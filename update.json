@@ -1,9 +1,9 @@
 {
- "versionCode": 27,
- "versionName": "2.5.7",
- "tag": "v2.5.7-beta.27",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.5.7.apk",
- "size": 4025579,
- "sha256": "5a5ff37a17219b0f34263f5082056654fd8c8c670f14de00d794bbdc6e1b940d",
- "notes": "• ⚙ → «Превышение скорости»: порог ползунком от +1 до +20 км/ч, шесть звуков на выбор (нажми — услышишь), громкость сигнала"
+ "versionCode": 28,
+ "versionName": "2.5.8",
+ "tag": "v2.5.8-beta.28",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.5.8.apk",
+ "size": 4165507,
+ "sha256": "82cae81783df229830c025bdc00c61887f91fd5e324ac6a449f14c1dcef0aa93",
+ "notes": "Звуки превышения: к шести встроенным добавлены восемь из бесплатного набора Kenney «Interface Sounds» (CC0): мягкий тон, звон, мелодия, три «вопроса», стекло, ошибка. Громкость и канал те же."
 }
