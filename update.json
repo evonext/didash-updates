@@ -1,9 +1,9 @@
 {
- "versionCode": 34,
- "versionName": "2.6.4",
- "tag": "v2.6.4-beta.34",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.4.apk",
- "size": 4181891,
- "sha256": "1267bc22ed9826116dcb2c11e7a7912c4d749212a075ed11c30d836447836660",
- "notes": "Штатный АВТО по AC_CTRL_MODE; нагрев/охлаждение — список сигналов для индикатора; убраны кнопка старого оконного режима и проверка голоса навигатора."
+ "versionCode": 35,
+ "versionName": "2.6.5",
+ "tag": "v2.6.5-beta.35",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.5.apk",
+ "size": 4190083,
+ "sha256": "eb1c2136ee0889810974a280de850ac5f94e5f601aa0ec1d98fbf2883c66fb5d",
+ "notes": "Манёвр и время прибытия в шапке (копия с мини-навигатора), погода по пути под температурой снаружи, узкая полоса мощности."
 }
