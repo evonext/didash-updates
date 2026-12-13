@@ -1,9 +1,9 @@
 {
- "versionCode": 32,
- "versionName": "2.6.2",
- "tag": "v2.6.2-beta.32",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.2.apk",
- "size": 4185987,
- "sha256": "d5ef1c9ac6f97eac0ed9694ff9f31e139cbc06162af03be1ac7b22c6acf5b7e8",
- "notes": "Проверка голоса навигатора: слушает 20 секунд, показывает канал и выход каждого звука (навигатор и сигнал превышения)."
+ "versionCode": 33,
+ "versionName": "2.6.3",
+ "tag": "v2.6.3-beta.33",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.3.apk",
+ "size": 4181891,
+ "sha256": "ac80850d6298e4136e6776e4ff226f654fe58fcd8a102b39c6f61196f3ca1144",
+ "notes": "Штатный АВТО находится по AC_CTRL_MODE (прошлые снимки перечитываются). Нагрев/охлаждение: список сигналов для индикатора. Убрана проверка голоса навигатора."
 }
