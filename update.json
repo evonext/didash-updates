@@ -1,9 +1,9 @@
 {
- "versionCode": 35,
- "versionName": "2.6.5",
- "tag": "v2.6.5-beta.35",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.5.apk",
+ "versionCode": 36,
+ "versionName": "2.6.6",
+ "tag": "v2.6.6-beta.36",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.6.apk",
  "size": 4190083,
- "sha256": "eb1c2136ee0889810974a280de850ac5f94e5f601aa0ec1d98fbf2883c66fb5d",
- "notes": "Манёвр и время прибытия в шапке (копия с мини-навигатора), погода по пути под температурой снаружи, узкая полоса мощности."
+ "sha256": "f08f913f171d2030a0ab56441644a5e7b59cf938eb734c5a09c1fd547600933d",
+ "notes": "Свёрнутый DiDash больше не грузит систему: навигатор в мини-окне перестаёт рисоваться, опрос машины засыпает. Манёвр перерисован в стиле DiDash, копия времени прибытия убрана."
 }
