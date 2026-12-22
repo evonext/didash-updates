@@ -1,9 +1,9 @@
 {
- "versionCode": 36,
- "versionName": "2.6.6",
- "tag": "v2.6.6-beta.36",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.6.apk",
- "size": 4190083,
- "sha256": "f08f913f171d2030a0ab56441644a5e7b59cf938eb734c5a09c1fd547600933d",
- "notes": "Свёрнутый DiDash больше не грузит систему: навигатор в мини-окне перестаёт рисоваться, опрос машины засыпает. Манёвр перерисован в стиле DiDash, копия времени прибытия убрана."
+ "versionCode": 37,
+ "versionName": "2.6.7",
+ "tag": "v2.6.7-beta.37",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.7.apk",
+ "size": 4194179,
+ "sha256": "3fe59cc15fd079caab25df549ac2dab739d66835a657cda2fe8e9918a098bcca",
+ "notes": "Ревью кода: старые root-помощники больше не остаются висеть, экран не пересчитывается каждую секунду, меньше мусора в памяти, спидометр обновляется 4 раза в секунду плавно."
 }
