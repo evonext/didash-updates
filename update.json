@@ -1,9 +1,9 @@
 {
- "versionCode": 39,
- "versionName": "2.6.9",
- "tag": "v2.6.9-beta.39",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.9.apk",
- "size": 4194179,
- "sha256": "28724c13f2a130ff8b15fbbe2a4bbaeac0c766c55e334298dbb71a770f08f8a3",
- "notes": "3D-машина занимает в памяти примерно вдвое меньше: картинки декодируются под реальный размер карточки."
+ "versionCode": 40,
+ "versionName": "2.6.10",
+ "tag": "v2.6.10-beta.40",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.10.apk",
+ "size": 4198275,
+ "sha256": "45712028ac367afd2828dfcf01d85d54e9a6124ff451e0df01be421c9f63a220",
+ "notes": "Второе ревью: исправлены авто-климат при пропавшем датчике, круг установки сломанного обновления, замирание цифр, выбор плеера при старте; меньше нагрузки от навигатора и 3D-машины."
 }
