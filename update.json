@@ -1,9 +1,9 @@
 {
- "versionCode": 37,
- "versionName": "2.6.7",
- "tag": "v2.6.7-beta.37",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.7.apk",
+ "versionCode": 38,
+ "versionName": "2.6.8",
+ "tag": "v2.6.8-beta.38",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.8.apk",
  "size": 4194179,
- "sha256": "3fe59cc15fd079caab25df549ac2dab739d66835a657cda2fe8e9918a098bcca",
- "notes": "Ревью кода: старые root-помощники больше не остаются висеть, экран не пересчитывается каждую секунду, меньше мусора в памяти, спидометр обновляется 4 раза в секунду плавно."
+ "sha256": "47a2ed6fdd5f80122c50dc569d8e93f4c6480289d0860a2d33b9c6aa51f092a6",
+ "notes": "Ревью кода: убраны зависшие root-помощники (и от старых версий), экран не пересчитывается каждую секунду, меньше мусора в памяти, спидометр 4 раза в секунду плавно."
 }
