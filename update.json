@@ -1,9 +1,9 @@
 {
- "versionCode": 38,
- "versionName": "2.6.8",
- "tag": "v2.6.8-beta.38",
- "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.8.apk",
+ "versionCode": 39,
+ "versionName": "2.6.9",
+ "tag": "v2.6.9-beta.39",
+ "apk": "https://github.com/evonext/didash-updates/raw/beta/DiDash-2.6.9.apk",
  "size": 4194179,
- "sha256": "47a2ed6fdd5f80122c50dc569d8e93f4c6480289d0860a2d33b9c6aa51f092a6",
- "notes": "Ревью кода: убраны зависшие root-помощники (и от старых версий), экран не пересчитывается каждую секунду, меньше мусора в памяти, спидометр 4 раза в секунду плавно."
+ "sha256": "28724c13f2a130ff8b15fbbe2a4bbaeac0c766c55e334298dbb71a770f08f8a3",
+ "notes": "3D-машина занимает в памяти примерно вдвое меньше: картинки декодируются под реальный размер карточки."
 }
